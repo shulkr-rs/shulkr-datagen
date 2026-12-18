@@ -1,8 +1,8 @@
 metadata.format.version = "1.1"
 
 [versions]
-minecraft = "26.4-snapshot-5"
-loom = "1.16-SNAPSHOT"
+minecraft = "26.4.1"
+loom = "1.20-SNAPSHOT"
 
 [plugins]
 loom = { id = "net.fabricmc.fabric-loom", version.ref = "loom" }
